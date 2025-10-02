@@ -1,0 +1,6 @@
+PatientID,PatientName,TestDate,TestName,Value,Unit,RefLow,RefHigh
+P001,Anita Kulkarni,2025-09-10,Glucose,95,mg/dL,70,99
+P001,Anita Kulkarni,2025-10-01,Glucose,120,mg/dL,70,99
+P002,Rajesh Patil,2025-09-20,Cholesterol,180,mg/dL,0,200
+P002,Rajesh Patil,2025-10-02,Cholesterol,210,mg/dL,0,200
+P003,Sneha Rao,2025-09-25,HB,13.5,g/dL,12,16
